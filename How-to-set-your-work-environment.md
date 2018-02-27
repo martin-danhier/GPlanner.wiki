@@ -15,10 +15,11 @@ Warning : it's going to take a **long** time.
 2. Then, go to **TEAM** -> **MANAGE CONNECTIONS...**
 
 3. Into **Local Git Repositories**, select **CLONE** :
-[Picture incoming]
+
+![](https://github.com/Xaphok/GPlanner/blob/master/Extras/2.PNG?raw=true)
 
 4. Eventually, you'll be asked to activate developer features into the Settings app. Select **DEVELOPER MODE** and **YES**.
 [Picture incoming]
 
-5. Back in Visual Studio, click on **MASTER** at the bottom right and select **NEW BRANCH**. You can't directly edit master (to prevent 
+5. Back in Visual Studio, click on **MASTER** at the bottom right and select **NEW BRANCH**. You can't directly edit master (to prevent mistakes like ACCIDENTALLY DESTROYING EVERYTHING) 
 
