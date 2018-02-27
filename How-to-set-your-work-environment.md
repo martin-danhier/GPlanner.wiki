@@ -18,10 +18,12 @@ Warning : it's going to take a **long** time.
 ![](https://github.com/Xaphok/GPlanner/blob/master/Extras/2.PNG?raw=true)
 
 4. Eventually, you'll be asked to activate developer features into the Settings app. Select **DEVELOPER MODE** and **YES**.
-[Picture incoming]
+
+![](https://github.com/Xaphok/GPlanner/blob/master/Extras/4.PNG?raw=true)
 
 5. Back in Visual Studio, click on **MASTER** at the bottom right and select **NEW BRANCH**. You can't directly edit master (to prevent mistakes like ACCIDENTALLY DESTROYING EVERYTHING). Name your branch (the name doesn't matter now) and **CREATE BRANCH**. You just "copied" locally the master branch, and you can edit that copy without any risks.
-[Picture incoming]
+
+![](https://github.com/Xaphok/GPlanner/blob/master/Extras/6.PNG?raw=true)
 
 ## 3. How to make a pull request ?
 
@@ -40,13 +42,19 @@ There are several ways to do that, but here we'll focus on the build-in github c
 1. Let's suppose you have done your changes. You are happy with that and you want to share them. First, go into the **TEAM EXPLORER** (usually near the solution explorer) and click the **HOME** button. 
 
 2. The first thing you want to do is to commit your changes into your local branch. Click the **CHANGES** button on the team explorer home.
-[Picture]
 
-3. Save all your files. Check if the selected branch is yours, then write a small text to describe what you did. Then, you can **COMMIT ALL**. You'll get a message like this : [Picture]
+![](https://github.com/Xaphok/GPlanner/blob/master/Extras/8.PNG?raw=true)
 
-4. Back to the team explorer home, click **SYNC*. That screen allows you to sync your local branch with the online one. Here, you created a local branch so you can **PUSH**. However, it can happen that you'll download an online branch and several people will be working on the same one. Then, you'll see new commits in "incoming commits". In this project, we'll try to stay alone on a branch. [Picture]
+3. Save all your files. Check if the selected branch is yours, then write a small text to describe what you did. Then, you can **COMMIT ALL**. You'll get a message like this : 
+
+![](https://github.com/Xaphok/GPlanner/blob/master/Extras/10.PNG?raw=true)
+
+4. Back to the team explorer home, click **SYNC*. That screen allows you to sync your local branch with the online one. Here, you created a local branch so you can **PUSH**. However, it can happen that you'll download an online branch and several people will be working on the same one. Then, you'll see new commits in "incoming commits". In this project, we'll try to stay alone on a branch. 
+
+![](https://github.com/Xaphok/GPlanner/blob/master/Extras/11.PNG?raw=true)
 
 5. You can go back to github now. If you did well, you'll immediately see that your branch was successfully synced. Then, other people can look at that branch, download it, test it etc... And you can **COMPARE AND PULL REQUEST**. You'll need to write a text to explain others what you did, why it's better etc... Then, a contributor will have to review it before it can be merged into master. It can also reject your pull request, or ask you to change something. You can commit and sync your branch even after having posted a pull request. If it's merged into master, you'll officially contributed to the project, thanks !  
-[Picture]
+
+![](https://github.com/Xaphok/GPlanner/blob/master/Extras/12.PNG?raw=true)
 
 
