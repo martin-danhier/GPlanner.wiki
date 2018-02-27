@@ -17,6 +17,8 @@ Warning : it's going to take a **long** time.
 3. Into **Local Git Repositories**, select **CLONE** :
 [Picture incoming]
 
-4. Eventually, you'll be asked to activate developer features into the Settings app.
-[Picture incoming
+4. Eventually, you'll be asked to activate developer features into the Settings app. Select **DEVELOPER MODE** and **YES**.
+[Picture incoming]
+
+5. Back in Visual Studio, click on **MASTER** at the bottom right and select **NEW BRANCH**. You can't directly edit master (to prevent 
 
