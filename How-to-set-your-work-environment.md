@@ -49,7 +49,7 @@ There are several ways to do that, but here we'll focus on the build-in github c
 
 ![](https://github.com/Xaphok/GPlanner/blob/master/Extras/10.PNG?raw=true)
 
-4. Back to the team explorer home, click **SYNC*. That screen allows you to sync your local branch with the online one. Here, you created a local branch so you can **PUSH**. However, it can happen that you'll download an online branch and several people will be working on the same one. Then, you'll see new commits in "incoming commits". In this project, we'll try to stay alone on a branch. 
+4. Back to the team explorer home, click **SYNC**. That screen allows you to sync your local branch with the online one. Here, you created a local branch so you can **PUSH**. However, it can happen that you'll download an online branch and several people will be working on the same one. Then, you'll see new commits in "incoming commits". In this project, we'll try to stay alone on a branch. 
 
 ![](https://github.com/Xaphok/GPlanner/blob/master/Extras/11.PNG?raw=true)
 
