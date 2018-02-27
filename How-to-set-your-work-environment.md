@@ -21,5 +21,11 @@ Warning : it's going to take a **long** time.
 4. Eventually, you'll be asked to activate developer features into the Settings app. Select **DEVELOPER MODE** and **YES**.
 [Picture incoming]
 
-5. Back in Visual Studio, click on **MASTER** at the bottom right and select **NEW BRANCH**. You can't directly edit master (to prevent mistakes like ACCIDENTALLY DESTROYING EVERYTHING) 
+5. Back in Visual Studio, click on **MASTER** at the bottom right and select **NEW BRANCH**. You can't directly edit master (to prevent mistakes like ACCIDENTALLY DESTROYING EVERYTHING). Name your branch (the name doesn't matter now) and **CREATE BRANCH**. You just "copied" locally the master branch, and you can edit that copy without any risks.
+[Picture incoming]
+
+## 3. How to make a pull request ?
+
+In the previous point, you cloned the repository on your machine. Typically, that when you edit something.
+Once you think that your modification is ready for merging with the master branch, 
 
