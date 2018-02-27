@@ -1,4 +1,3 @@
-# How to set your work environment ?
 If you want to code and test the project, you'll need to install Xamarin, clone the repository and make sure you are able to test the software.
 If you already know how to do all of that, you can skip this page.
 
